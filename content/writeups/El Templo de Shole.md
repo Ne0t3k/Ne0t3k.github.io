@@ -400,4 +400,4 @@ La cadena de compromiso combina cuatro fallos encadenados: una comparación de h
 
 ## Certificado de máquina completada
 
-![Certificado de finalización — El Templo de Shole (The Hackers Labs)](/images/el-templo-de-shole/certificado-neotek-el-templo-de-shole.png)
+![Certificado de finalización — El Templo de Shole (The Hackers Labs)](/images/writeups/el-templo-de-shole/certificado-neotek-el-templo-de-shole.png)
