@@ -383,7 +383,7 @@ El documento extraído indica la contraseña de root del contexto interno (`T3mp
 Se autentica como root en el servicio interno con la credencial reutilizada:
 
 <pre class="term-log">
-<span class="cmd">$ sshpass -p 'T3mpl0Sh0l3R00t' ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -p 2222 root@127.0.0.1</span>
+<span class="cmd">$ sshpass -p 'T3mpl0Sh0l3...' ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -p 2222 root@127.0.0.1</span>
 <span class="hl-green">Welcome to Alpine!
 TheHackersLabs:~# id && hostname
 uid=0(root) gid=0(root) groups=0(root),0(root),1(bin),2(daemon),3(sys),4(adm),6(disk),10(wheel),11(floppy),20(dialout),26(tape),27(video)
