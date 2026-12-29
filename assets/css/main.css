@@ -868,3 +868,34 @@ footer {
   outline: 2px solid var(--cyan);
   outline-offset: 3px;
 }
+
+/* ============================
+   Portada de tarjetas (write-ups)
+   ============================ */
+
+.card-cover {
+  display: block;
+  margin: -1.35rem -1.35rem 1rem;
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.card-cover img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  filter: saturate(0.85);
+  transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+.card:hover .card-cover img {
+  filter: saturate(1.1);
+  transform: scale(1.02);
+}
+
+@media (max-width: 760px) {
+  .card-cover {
+    margin: -1.35rem -1.35rem 1rem;
+  }
+}
