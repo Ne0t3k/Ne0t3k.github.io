@@ -1,5 +1,6 @@
 ---
 title: "Metodología de reconocimiento y enumeración"
+cover: "/images/metodologias/Metodología-de-reconocimiento-y-enumeración/cover.png"
 date: 2026-09-08
 draft: false
 tags: ["red-team", "reconocimiento", "enumeracion"]
