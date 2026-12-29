@@ -713,4 +713,4 @@ Las credenciales expuestas y los demás hallazgos de enumeración quedan como in
 
 ## Certificado de máquina completada
 
-![Certificado de finalización — Curiosity (The Hackers Labs)](/images/writeups/Academy/certificado-neotek-academy.png)
+![Certificado de finalización — Academy (The Hackers Labs)](/images/writeups/Academy/certificado-neotek-academy.png)
