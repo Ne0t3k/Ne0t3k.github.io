@@ -1,5 +1,6 @@
 ---
 title: "TheHackersLabs: Banco"
+cover: "/images/writeups/El-Banco/cover.png"
 date: 2026-08-09
 draft: false
 plataforma: "The Hackers Labs"
@@ -498,3 +499,7 @@ Los avisos de "grupo de proceso de terminal" y "sin control de trabajos" son hab
 ## Conclusión
 
 La cadena de compromiso combina tres fallos independientes: validación insuficiente de rutas en `descargar.php`, exposición de credenciales en texto claro dentro del webroot, y una configuración SUID peligrosa sobre `chattr` que permite manipular scripts privilegiados en ejecución periódica. Como medidas correctivas: saneamiento estricto del parámetro `archivo` mediante lista blanca, retirada del bit SUID de `chattr`/`lsattr` (sin justificación operativa razonable en la mayoría de sistemas), y almacenamiento de credenciales fuera del webroot con hashing adecuado.
+
+## Certificado de máquina completada
+
+![Certificado de finalización — El Banco (The Hackers Labs)](/images/writeups/El-Banco/certificado-neotek-banco.png)
