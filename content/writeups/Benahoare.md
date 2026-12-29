@@ -1,5 +1,6 @@
 ---
 title: "TheHackersLabs: Benahoare"
+cover: "/images/writeups/Benahoare/cover.png"
 date: 2026-09-07T20:56:00+02:00
 draft: false
 description: "Recorrido completo de la máquina Benahoare: enumeración SMB con sesión nula, extracción de credenciales de una cuenta de servicio desde un script de mantenimiento expuesto en un recurso compartido, exposición de la cuenta de servicio en un endpoint de diagnóstico REST, acceso inicial por WinRM y escalada de privilegios abusando de permisos débiles sobre el servicio GuancheVMS."
@@ -559,3 +560,7 @@ Mode                LastWriteTime         Length Name
 La cadena de compromiso combina tres fallos independientes, ninguno crítico por sí solo, pero encadenables entre sí: un recurso SMB de solo lectura (`Soporte_Tecnico`) accesible sin autenticación que expone un script de PowerShell con una contraseña de cuenta de servicio en texto plano; un endpoint de diagnóstico REST sin autenticación en el puerto 8080 que confirma el nombre de esa misma cuenta de servicio (`svc_camaras`), pese a que sus propias notas internas advierten de no exponerla; y una ACL de servicio (`GuancheVMS`) mal configurada que concede permisos de escritura (`WP`) sobre su `BINARY_PATH_NAME` a la propia cuenta de servicio, permitiendo reconfigurarlo para ejecutar comandos arbitrarios como `LocalSystem`.
 
 Como medidas correctivas: eliminar sesiones nulas y revisar permisos de recursos SMB expuestos a todo el dominio o red, no almacenar credenciales en texto plano en scripts de mantenimiento (usar un gestor de secretos o `gMSA`), retirar o proteger con autenticación cualquier endpoint de diagnóstico en producción, y auditar periódicamente las ACL de servicios con `sc.exe sdshow` o herramientas como `PowerUp`/`WinPEAS` para detectar `WP`/`GENERIC_WRITE` concedidos a cuentas no administrativas.
+
+## Certificado de máquina completada
+
+![Certificado de finalización — Benahoare (The Hackers Labs)](/images/writeups/Benahoare/certificado-neotek-benahoare.png)
