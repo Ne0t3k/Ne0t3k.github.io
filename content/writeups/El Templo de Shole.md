@@ -1,5 +1,6 @@
 ---
 title: "TheHackersLabs: El Templo de Shole"
+cover: "/images/writeups/el-templo-de-shole/cover.png"
 date: 2026-12-28
 draft: false
 plataforma: "The Hackers Labs"
