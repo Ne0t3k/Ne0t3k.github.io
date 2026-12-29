@@ -780,4 +780,4 @@ SuraxCorp encadena seis fallos de naturaleza muy distinta: exposición de un ser
 
 ## Certificado de máquina completada
 
-![Certificado de finalización — Curiosity (The Hackers Labs)](/images/writeups/SuraxCorp/certificado-neotek-suraxcorp.png)
+![Certificado de finalización — SuraxCorp (The Hackers Labs)](/images/writeups/SuraxCorp/certificado-neotek-suraxcorp.png)
