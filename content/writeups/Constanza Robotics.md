@@ -1,5 +1,6 @@
 ---
 title: "TheHackersLabs: Constanza Robotics"
+cover: "/images/writeups/Constanza-Robotics/cover.png"
 date: 2026-08-25
 draft: false
 plataforma: "The Hackers Labs"
@@ -415,3 +416,7 @@ TheHackersLabs
 ## Conclusión
 
 La cadena de compromiso combina tres fallos independientes: una inyección SQL clásica por concatenación directa de entrada de usuario en el formulario de login, sin prepared statements ni validación; reutilización de contraseñas entre la aplicación web y las cuentas del sistema operativo; y una capability `cap_setuid` asignada a un script de mantenimiento (`pybackup`) que permite escalar a root sin depender de sudo ni de un binario SUID tradicional. Como medidas correctivas: uso de consultas parametrizadas (prepared statements) en toda la capa de autenticación, políticas de contraseñas distintas entre servicios web y de sistema, y auditoría periódica de capabilities asignadas con `getcap -r /` además de la habitual búsqueda de binarios SUID.
+
+## Certificado de máquina completada
+
+![Certificado de finalización — Constanza Robotics (The Hackers Labs)](/images/writeups/Constanza-Robotics/certificado-neotek-constanza-robotics.png)
