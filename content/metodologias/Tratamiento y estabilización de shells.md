@@ -1,5 +1,6 @@
 ---
 title: "Metodología de tratamiento y estabilización de shells"
+cover: "/images/metodologias/Tratamiento-y-estabilización-de-shells/cover.png"
 date: 2026-09-14
 draft: false
 tags: ["red-team", "post-explotacion"]
