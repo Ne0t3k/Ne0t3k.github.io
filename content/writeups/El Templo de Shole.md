@@ -172,7 +172,7 @@ La salida en modo verbose revela la causa del fallo: sshpass interpreta el segun
 OpenSSH 8.4 y versiones posteriores permiten delegar la contraseña en un programa auxiliar (*askpass*) que el cliente invoca en **cada** petición de contraseña, incluidos los reprompts:
 
 <pre class="term-log">
-<span class="cmd">$ cat > /tmp/ask.sh
+<span class="cmd">$ cat /tmp/ask.sh
 #!/bin/sh
 python3 -c "print('N'*600)"
 </span>
