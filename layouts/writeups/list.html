@@ -179,6 +179,16 @@
                 data-dificultad="{{ $dificultad | lower }}"
                 data-sistema="{{ delimit $sistemasIDs "," }}"
               >
+                {{ with .Params.cover }}
+                <a class="card-cover" href="{{ $.RelPermalink }}">
+                  <img
+                    src="{{ . }}"
+                    alt="Portada de la máquina"
+                    loading="lazy"
+                  />
+                </a>
+                {{ end }}
+
                 <p class="tag">{{ .Section | humanize }}</p>
 
                 <div class="card-badges">
