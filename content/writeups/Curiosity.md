@@ -516,3 +516,7 @@ La cadena de compromiso de Curiosity parte de cero credenciales y llega al contr
 **Credenciales en MSSQL**: no almacenar contraseñas en tablas de bases de datos, ni siquiera hasheadas con MD5; ese algoritmo está roto para fines de protección de contraseñas y se crackea de forma trivial. Migrar las cuentas de servicio a credenciales gestionadas (GMSA) sin dejar copias de seguridad en aplicaciones internas.
 
 **GMSA y delegación restringida**: revisar `PrincipalsAllowedToReadPassword` de cada GMSA y limitarlo estrictamente a las cuentas que la consumen; una cuenta de servicio SQL de bajo privilegio dentro de `GMSA_USERS` convierte el password gestionado en material de escalada. Auditar la delegación configurada (`msDS-AllowedToDelegateTo`, `TRUSTED_TO_AUTH_FOR_DELEGATION`) y sustituir la delegación clásica por [delegación restringida basada en recursos (RBCD)](https://learn.microsoft.com/en-us/windows-server/security/kerberos/kerberos-constrained-delegation-overview) con la lista mínima de servicios, evitando siempre delegaciones hacia servicios sensibles del propio controlador de dominio.
+
+## Certificado de máquina completada
+
+![Certificado de finalización — Curiosity (The Hackers Labs)](/images/writeups/Curiosity/certificado-neotek-curiosity.png)
