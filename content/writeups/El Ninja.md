@@ -1,5 +1,6 @@
 ---
 title: "TheHackersLabs: El Ninja"
+cover: "/images/writeups/El-Ninja/cover.png"
 date: 2026-09-12
 draft: false
 plataforma: "The Hackers Labs"
@@ -815,3 +816,7 @@ La cadena de compromiso de El Ninja se sostiene sobre tres fallos que, por separ
 
 **Persistencia mediante systemd y cron:** monitorizar la creación de unidades en `/etc/systemd/system/` y entradas en `/etc/cron.d/` con reglas de `auditd` (`-w /etc/systemd/system -p wa`, `-w /etc/cron.d -p wa`) o herramientas de integridad como `AIDE`. Corresponde a la técnica [T1053 (Scheduled Task/Job) de MITRE ATT&CK](https://attack.mitre.org/techniques/T1053/), con la sub-técnica [T1053.003 (Cron)](https://attack.mitre.org/techniques/T1053/003/) específica para el vector de persistencia vía cron documentado en este ejercicio.
 </content>
+
+## Certificado de máquina completada
+
+![Certificado de finalización — El Ninja (The Hackers Labs)](/images/writeups/El-Ninja/certificado-neotek-el-ninja.png)
