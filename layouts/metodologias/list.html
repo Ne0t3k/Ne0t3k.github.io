@@ -23,14 +23,30 @@
   <div class="post-list" id="metodologias-grid">
     {{ range .Pages.ByDate.Reverse }}
       {{ $tags := .Params.tags | default slice }}
+      {{ $page := . }}
       <article class="panel card" data-tags="{{ delimit $tags "," | lower }}">
+        {{ with .Params.cover }}
+        <a class="card-cover" href="{{ $page.RelPermalink }}">
+          <img
+            src="{{ . }}"
+            alt="Portada de {{ $page.Title }}"
+            loading="lazy"
+          />
+        </a>
+        {{ end }}
+
         <p class="tag">{{ .Section | humanize }}</p>
+
         <div class="card-badges">
           {{ range $tags }}<span class="badge badge-sistema">{{ . | humanize }}</span>{{ end }}
         </div>
+
         <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+
         <p>{{ .Description | default .Summary }}</p>
+
         <div class="card-meta">{{ .Date.Format "02/01/2006" }} · {{ .ReadingTime }} min</div>
+
         <a class="read" href="{{ .RelPermalink }}">Leer metodología →</a>
       </article>
     {{ else }}
