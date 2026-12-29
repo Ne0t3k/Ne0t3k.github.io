@@ -1,5 +1,6 @@
 ---
 title: "TheHackersLabs: SuraxCorp"
+cover: "/images/writeups/SuraxCorp/cover.png"
 date: 2026-09-16
 draft: false
 plataforma: "The Hackers Labs"
@@ -776,3 +777,7 @@ SuraxCorp encadena seis fallos de naturaleza muy distinta: exposición de un ser
 
 **Sudo sin restricción sobre telnet:** retirar la regla `sudo NOPASSWD: /usr/bin/telnet` salvo necesidad operativa estrictamente justificada; en tal caso, revisar el binario contra la base de [GTFOBins](https://gtfobins.github.io/gtfobins/telnet/) antes de conceder privilegios elevados sobre él, ya que su modo interactivo permite escape directo a shell del sistema.
 </content>
+
+## Certificado de máquina completada
+
+![Certificado de finalización — Curiosity (The Hackers Labs)](/images/writeups/SuraxCorp/certificado-neotek-suraxcorp.png)
