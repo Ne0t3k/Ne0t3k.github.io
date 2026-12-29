@@ -1,5 +1,6 @@
 ---
 title: "TheHackersLabs: Curiosity"
+cover: "/images/writeups/Curiosity/cover.png"
 date: 2026-10-15T13:30:00+02:00
 draft: false
 description: "Compromiso completo del dominio HACKME.THL partiendo de cero credenciales: captura de un hash NTLMv2 mediante LLMNR/NBT-NS Poisoning contra peticiones de un recurso SQL inexistente, crackeo de una contraseña estacional, abuso de una ACL mal delegada (ForceChangePassword/GenericWrite del grupo IT Admins) para tomar la cuenta dba_adm, extracción de credenciales almacenadas en una base de datos MSSQL, lectura del password de una cuenta GMSA y escalada final a administrador mediante S4U2self/S4U2Proxy abusando de la delegación restringida configurada en el dominio."
