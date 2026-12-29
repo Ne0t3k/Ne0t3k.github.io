@@ -1,5 +1,6 @@
 ---
 title: "OPSEC para investigadores"
+cover: "/images/metodologias/OPSEC-para-investigadores-OSINT/cover.png"
 date: 2026-08-09
 draft: false
 tags: ["osint", "socmint"]
