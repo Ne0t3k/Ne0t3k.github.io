@@ -1,5 +1,6 @@
 ---
 title: "VulNyx: CraftFall"
+cover: "/images/writeups/CraftFall/cover.png"
 date: 2026-10-03
 draft: false
 plataforma: "VulNyx"
