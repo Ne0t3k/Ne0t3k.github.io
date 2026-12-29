@@ -179,8 +179,9 @@
                 data-dificultad="{{ $dificultad | lower }}"
                 data-sistema="{{ delimit $sistemasIDs "," }}"
               >
+                {{ $page := . }}
                 {{ with .Params.cover }}
-                <a class="card-cover" href="{{ $.RelPermalink }}">
+                <a class="card-cover" href="{{ $page.RelPermalink }}">
                   <img
                     src="{{ . }}"
                     alt="Portada de la máquina"
