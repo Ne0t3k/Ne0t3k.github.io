@@ -1,5 +1,6 @@
 ---
 title: "Metodología de reconocimiento de subdirectorios y fuzzing web"
+cover: "/images/metodologias/Reconocimiento-de-Subdirectorios-y-Fuzzing-Web/cover.png"
 date: 2026-09-15
 draft: false
 tags: ["red-team", "reconocimiento", "fuzzing", "web"]
