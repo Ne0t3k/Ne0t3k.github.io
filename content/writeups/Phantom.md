@@ -1,5 +1,6 @@
 ---
 title: "TheHackersLabs: Phantom"
+cover: "/images/writeups/Phantom/cover.png"
 date: 2026-09-10T20:51:00+02:00
 draft: false
 description: "Compromiso completo del dominio PHANTOM.THL: abuso de ACLs mal calculadas para escalar desde un usuario inicial hasta WinRM, captura de un hash NTLMv2 mediante LLMNR Poisoning, recuperación de una contraseña en texto claro desde un objeto tombstone de Active Directory, password spraying, escalada a Administrador mediante ADCS ESC3 y persistencia final con DCSync y Golden Ticket."
@@ -895,3 +896,7 @@ La cadena de compromiso de Phantom combina cinco fallos independientes que, enca
 **ADCS ESC3**: auditar periódicamente todas las plantillas de certificado con `certipy-ad find -vulnerable`; restringir el EKU `Certificate Request Agent` solo a cuentas de servicio estrictamente necesarias, nunca a usuarios estándar. Aplicar el principio de mínimo privilegio en `Enrollment Rights`. Consultar la [documentación de Microsoft sobre AD CS](https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/) y los [advisories de MITRE ATT&CK sobre abuso de certificados (T1649)](https://attack.mitre.org/techniques/T1649/).
 
 **DCSync / Golden Ticket**: restringir los permisos de replicación de directorio (*Replicating Directory Changes* / *Replicating Directory Changes All*) exclusivamente a cuentas de servicio de replicación legítimas. Rotar el hash de `krbtgt` dos veces de forma periódica y tras cualquier incidente confirmado, siguiendo las [recomendaciones de Microsoft sobre reseteo de krbtgt](https://learn.microsoft.com/en-us/windows-server/security/kerberos/kerberos-golden-ticket-mitigation). Monitorizar el evento 4662 (acceso a objetos con GUID de replicación) para detectar DCSync no autorizado.
+
+## Certificado de máquina completada
+
+![Certificado de finalización — Phantom (The Hackers Labs)](/images/writeups/Phantom/certificado-neotek-phantom-robotics.png)
