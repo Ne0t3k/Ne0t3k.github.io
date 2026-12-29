@@ -1,5 +1,6 @@
 ---
 title: "VulNyx: Connection"
+cover: "/images/writeups/Connection/cover.png"
 date: 2026-10-02
 draft: false
 plataforma: "VulNyx"
