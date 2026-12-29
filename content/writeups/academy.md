@@ -1,5 +1,6 @@
 ---
 title: "TheHackersLabs: Academy"
+cover: "/images/writeups/Academy/cover.png"
 date: 2026-10-11
 draft: false
 plataforma: "The Hackers Labs"
@@ -709,3 +710,7 @@ La cadena de compromiso de Academy se sostiene sobre dos fallos encadenados: una
 y una tarea cron que ejecuta `/opt/backup.sh` como root desde un directorio propiedad de `www-data`, permitiendo que el usuario del servidor web cree el script que posteriormente ejecutará el proceso privilegiado. 
 El primer fallo proporciona ejecución de comandos como `www-data`; el segundo convierte ese acceso en una escalada a root al establecer el bit SUID sobre `/bin/bash` y conservar el UID efectivo privilegiado mediante `bash -p`. 
 Las credenciales expuestas y los demás hallazgos de enumeración quedan como información adicional, pero no intervienen en la vía de compromiso confirmada: el punto decisivo es que una cuenta de servicio sin privilegios controla el contenido de una ruta ejecutada por root.
+
+## Certificado de máquina completada
+
+![Certificado de finalización — Curiosity (The Hackers Labs)](/images/writeups/Academy/certificado-neotek-academy.png)
