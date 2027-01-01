@@ -3,7 +3,7 @@ title: "OPSEC para investigadores"
 cover: "/images/metodologias/OPSEC-para-investigadores-OSINT/cover.png"
 date: 2026-08-09
 draft: false
-tags: ["osint", "socmint"]
+tags: ["osint"]
 categories: ["metodologias"]
 summary: "Guía técnica y práctica de OPSEC para investigadores OSINT/SOCMINT: identidades, infraestructura, mitigación de fingerprinting, errores de correlación y un catálogo anotado de herramientas reales con enlace y uso concreto."
 ---
