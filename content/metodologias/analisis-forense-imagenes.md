@@ -1,5 +1,6 @@
 ---
-title: "Metodología de mejora y examen forense de imágenes con ImageJ"
+title: "Metodología de mejora y examen forense de imágenes"
+cover: "/images/metodologias/analisis-forense-imagenes/cover.png"
 date: 2026-12-29
 draft: true
 tags: ["forense", "imagen", "ImageJ", "FFT", "documentoscopia"]
