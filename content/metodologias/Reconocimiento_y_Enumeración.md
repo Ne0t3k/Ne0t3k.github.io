@@ -3,7 +3,7 @@ title: "Metodología de reconocimiento y enumeración"
 cover: "/images/metodologias/Metodología-de-reconocimiento-y-enumeración/cover.png"
 date: 2026-09-08
 draft: false
-tags: ["red-team", "reconocimiento", "enumeracion"]
+tags: ["reconocimiento"]
 categories: ["metodologias"]
 summary: "Metodología para las fases de reconocimiento y enumeración en un test de intrusión: footprinting pasivo y activo, fingerprinting, escaneo de puertos, Nmap en profundidad y enumeración de servicios."
 ---
