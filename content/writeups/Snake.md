@@ -15,7 +15,7 @@ dificultad: "principiante"
 
 **Publicado el 1 de enero de 2027 · Por Ne0t3k · 15 minutos de lectura**
 
-La máquina SNAKE de TheHackersLabs plantea una cadena de ataque que arranca con la manipulación del DOM en el navegador — explotando un juego arcade cuyo estado se expone globalmente — y termina con control total de dos contextos: un contenedor de puntuaciones y el servidor host real. El punto de entrada es la inspección del código JavaScript del juego, que revela credenciales SSH codificadas en Base64. A partir de ahí, la escalada se produce mediante un binario SUID que concatena comandos sin sanitizar, permitiendo el acceso a `/root`. El movimiento lateral hacia el host real se consigue con una clave privada exfiltrada desde el contenedor, donde un PDF protegido con contraseña contiene las credenciales de administrador. La persistencia final se implementa mediante una unidad systemd que mantiene una reverse shell hacia el equipo atacante.
+La máquina SNAKE de TheHackersLabs plantea una cadena de ataque que arranca con la manipulación del DOM en el navegador — explotando un juego arcade cuyo estado se expone globalmente — y termina con control total de dos contextos: un contenedor de puntuaciones y el servidor host real. El punto de entrada es la inspección del código JavaScript del juego, que revela credenciales SSH codificadas en Base64. A partir de ahí, la escalada se produce mediante un binario SUID que concatena comandos sin sanitizar, permitiendo el acceso a `/root`. El movimiento lateral hacia el host real se consigue con una clave privada exfiltrada desde el contenedor, donde un PDF protegido con contraseña contiene las credenciales de administrador, lo que nos permite modificar la contraseña de root para elevar privilegios. La persistencia final se implementa mediante una unidad systemd que mantiene una reverse shell hacia el equipo atacante.
 
 IP objetivo: `10.0.2.140`. IP atacante: `10.0.2.3`. Las flags se muestran parcialmente censuradas para no facilitar la resolución directa a terceros; el objetivo de este artículo es documentar la metodología, no las respuestas.
 
@@ -208,6 +208,8 @@ No es necesario ejecutar `checkWin()` ni `reveal()` manualmente. Ambas funciones
 
 En cuanto se procesa el siguiente ciclo de `requestAnimationFrame()`, la comprobación resulta afirmativa y el premio se desbloquea:
 
+![Página Web](/images/writeups/Snake/02-Web.png)
+
 <pre class="term-log">
 <span class="hl-green">[+] PREMIO DE TEMPORADA DESBLOQUEADO
     -------------------------0]--------
@@ -219,8 +221,6 @@ En cuanto se procesa el siguiente ciclo de `requestAnimationFrame()`, la comprob
 
     Servidor de puntuaciones del arcade. No lo compartas.</span>
 </pre>
-
-![Página Web](/images/writeups/Snake/02-Web.png)
 
 ## Acceso inicial — SSH al contenedor (puerto 2222)
 
@@ -369,7 +369,7 @@ LISTEN 0 128 127.0.0.1:18080 0.0.0.0:*
 
 ![Página Web](/images/writeups/Snake/03-Web-tunel.png)
 
-## Escalada final — Reutilización de credenciales
+## Escalada final — Modificación de credenciales
 
 Las credenciales modificadas en el servicio GCC permiten escalar a root mediante `su`:
 
@@ -451,7 +451,7 @@ La conexión persiste automáticamente incluso si se cierra o reinicia la máqui
 
 ## Conclusión
 
-La cadena de compromiso de SNAKE ilustra la importancia de la seguridad en el cliente: la exposición del estado del juego mediante `window.SNAKE` permitió la extracción de credenciales sin necesidad de vulnerar el servidor web directamente. La escalada en el contenedor explotó un binario SUID mal sanitizado que permitió la ejecución de comandos arbitrarios como root. El movimiento lateral se consiguió mediante una clave SSH almacenada inseguramente, y la escalada final en el host se produjo por reutilización de credenciales entre contextos (PDF y sistema operativo). La persistencia mediante systemd demuestra cómo un atacante puede mantener acceso permanente una vez comprometido el sistema.
+La cadena de compromiso de SNAKE ilustra la importancia de la seguridad en el cliente: la exposición del estado del juego mediante `window.SNAKE` permitió la extracción de credenciales sin necesidad de vulnerar el servidor web directamente. La escalada en el contenedor explotó un binario SUID mal sanitizado que permitió la ejecución de comandos arbitrarios como root. El movimiento lateral se consiguió mediante una clave SSH almacenada inseguramente, y la escalada final en el host se produjo por reutilización de credenciales entre contextos (PDF y sistema de gestión de credenciales) para la posterior modificaciónde credenciales de root. La persistencia mediante systemd demuestra cómo un atacante puede mantener acceso permanente una vez comprometido el sistema.
 
 **Medidas correctivas:** validar la entrada en binarios SUID (usando arrays en lugar de concatenación de strings), nunca almacenar claves SSH sin cifrar en contenedores, evitar la reutilización de contraseñas entre servicios y contextos, y monitorizar la creación de unidades systemd no autorizadas.
 
