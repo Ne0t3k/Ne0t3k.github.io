@@ -3,7 +3,7 @@ title: "Metodología de reconocimiento y enumeración en Active Directory"
 cover: "/images/metodologias/Reconocimiento_y_Enumeración_AD/cover.png"
 date: 2026-09-09
 draft: false
-tags: ["red-team", "reconocimiento", "enumeracion"]
+tags: ["reconocimiento"]
 categories: ["metodologias"]
 summary: "Metodología para las fases de reconocimiento y enumeración en entornos Active Directory: descubrimiento del dominio, enumeración sin credenciales, LDAP, SMB, Kerberos, RID brute-force y recolección de relaciones con BloodHound."
 ---
