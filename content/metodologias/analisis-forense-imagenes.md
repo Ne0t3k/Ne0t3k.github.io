@@ -2,7 +2,7 @@
 title: "Metodología de mejora y examen forense de imágenes"
 cover: "/images/metodologias/analisis-forense-imagenes/cover.png"
 date: 2026-12-29
-draft: true
+draft: false
 tags: ["forense", "imagen", "ImageJ", "FFT", "documentoscopia"]
 categories: ["metodologias"]
 summary: "Metodología para reducir desenfoque de movimiento, eliminar tramas periódicas con FFT, detectar zonas clonadas y corregir perspectiva en imágenes mediante ImageJ."
@@ -17,14 +17,7 @@ información relevante: una matrícula, una huella dactilar o una firma.
 
 La mejora y el examen de imágenes deben tratarse como una fase propia del
 análisis, con un procedimiento definido, parámetros documentados y resultados
-verificables. El objetivo no es "que se vea mejor", sino responder de forma
-fiable a preguntas como:
-
-- ¿El problema es de enfoque, de interferencia, de manipulación o de geometría?
-- ¿Qué técnica es la adecuada para ese tipo de degradación?
-- ¿Qué parámetros se han aplicado y con qué valores?
-- ¿El resultado es reproducible y queda documentado?
-- ¿Qué limitaciones quedan tras el procesado?
+verificables. 
 
 Esta metodología reúne cuatro procedimientos realizados con ImageJ sobre
 material de laboratorio: reducción del desenfoque de movimiento mediante
