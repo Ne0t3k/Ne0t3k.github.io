@@ -129,8 +129,6 @@ eliminarla sin destruir el resto de la información.
 6. Ajustar los parámetros W&L para ajustar el contraste y visualizar la huella
    dactilar.
 
-![Imagen de partida con trama periódica](/images/metodologias/analisis-forense-imagenes/05-fft-trama-periódica.png)
-
 ![Espectro FFT con los picos de la trama y máscara binaria](/images/metodologias/analisis-forense-imagenes/06-fft-espectro-mascara.png)
 
 ![Imagen recuperada tras la FFT inversa](/images/metodologias/analisis-forense-imagenes/07-fft-resultado.png)
@@ -282,7 +280,7 @@ homografía con interpolación bilineal.
 
 Uso: **Plugins > Compile and Run > PerspectiveCorrector.java**
 
-\`\`\`java
+```java
 import ij.IJ;
 import ij.ImagePlus;
 import ij.gui.DialogListener;
@@ -494,7 +492,7 @@ public class PerspectiveCorrector implements PlugIn, DialogListener {
         return i > 0 ? name.substring(0, i) : name;
     }
 }
-\`\`\`
+```
 
 ## 6. Errores frecuentes
 
