@@ -3,7 +3,7 @@ title: "Metodología de mejora y examen forense de imágenes"
 cover: "/images/metodologias/analisis-forense-imagenes/cover.png"
 date: 2026-12-29
 draft: false
-tags: ["forense", "imagen", "ImageJ", "FFT", "documentoscopia"]
+tags: ["forense"]
 categories: ["metodologias"]
 summary: "Metodología para reducir desenfoque de movimiento, eliminar tramas periódicas con FFT, detectar zonas clonadas y corregir perspectiva en imágenes mediante ImageJ."
 ---
