@@ -3,7 +3,7 @@ title: "Metodología de reconocimiento de subdirectorios y fuzzing web"
 cover: "/images/metodologias/Reconocimiento-de-Subdirectorios-y-Fuzzing-Web/cover.png"
 date: 2026-09-15
 draft: false
-tags: ["red-team", "reconocimiento", "fuzzing", "web"]
+tags: ["reconocimiento"]
 categories: ["metodologias"]
 summary: "Metodología para el descubrimiento de contenido web en un test de intrusión: fundamentos del fuzzing, diccionarios y SecLists, content discovery con ffuf, gobuster, feroxbuster, dirsearch y wfuzz, fuzzing de extensiones, VHosts, parámetros, JSON/APIs, modos multi-wordlist, bypass de 403 y evasión de WAF."
 ---
