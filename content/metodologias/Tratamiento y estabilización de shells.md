@@ -3,7 +3,7 @@ title: "Metodología de tratamiento y estabilización de shells"
 cover: "/images/metodologias/Tratamiento-y-estabilización-de-shells/cover.png"
 date: 2026-09-14
 draft: false
-tags: ["red-team", "post-explotacion"]
+tags: ["post-explotacion"]
 categories: ["metodologias"]
 summary: "Metodología para clasificar, estabilizar, operar, recuperar y documentar shells en Linux y Windows: TTY/PTTY, gestión de terminal, transporte, transferencia de ficheros, OPSEC operativa y trazabilidad."
 ---
