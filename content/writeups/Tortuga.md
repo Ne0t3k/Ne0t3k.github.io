@@ -91,8 +91,8 @@ Se examina el sitio servido por Apache. La página principal enlaza a dos rutas 
 &lt;h1&gt;Bienvenido a Isla Tortuga&lt;/h1&gt;
 &lt;h2&gt;El refugio de los corsarios&lt;/h2&gt;
 &lt;p&gt;
-    <span class="hl">&lt;a href="mapa.php"&gt;Ver el mapa de la isla&lt;/a&gt;</span> | 
-    <span class="hl">&lt;a href="tripulacion.php"&gt;Conocer la tripulación&lt;/a&gt;</span>
+    &lt;a href="<span class="hl">mapa.php</span>"&gt;Ver el mapa de la isla&lt;/a&gt; | 
+    &lt;a href="<span class="hl">tripulacion.php</span>"&gt;Conocer la tripulación&lt;/a&gt;
 &lt;/p&gt;
 </pre>
 
