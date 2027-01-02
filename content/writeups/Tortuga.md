@@ -134,7 +134,7 @@ Hydra ([https://github.com/vanhauser-thc/thc-hydra](https://github.com/vanhauser
 [WARNING] Many SSH configurations limit the number of parallel tasks, it is recommended to reduce the tasks: use -t 4
 [DATA] max 1 task per 1 server, overall 1 task, 1 login try (l:1/p:1), ~1 try per task
 [DATA] attacking ssh://10.0.2.17:22/
-[ATTEMPT] target 10.0.2.17 - login "grumete" - pass "1234" - 1 of 1 [child 0] (0/0)
+[ATTEMPT] target 10.0.2.17 - login "grumete" - pass "..." - 1 of 1 [child 0] (0/0)
 <span class="hl">[22][ssh] host: 10.0.2.17   login: grumete   password: ...</span>
 1 of 1 target successfully completed, 1 valid password found
 Hydra ([https://github.com/vanhauser-thc/thc-hydra](https://github.com/vanhauser-thc/thc-hydra)) finished at 2027-01-02 12:34:37
