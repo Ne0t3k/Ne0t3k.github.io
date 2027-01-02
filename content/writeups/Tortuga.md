@@ -111,10 +111,10 @@ Revisión manual de ambas páginas:
 <pre class="term-log">
 <span class="cmd">$ curl -s http://10.0.2.17/tripulacion.php</span>
 &lt;ul&gt;
-    &lt;li&gt;&lt;b&gt;Capitán Barbanegra&lt;/b&gt; – Estratega implacable.&lt;/li&gt;
-    &lt;li&gt;&lt;b&gt;Corsario Rojo&lt;/b&gt; – Maestro de la espada.&lt;/li&gt;
-    &lt;li&gt;&lt;b&gt;Grumete Verde&lt;/b&gt; – Aprendiz despistado.&lt;/li&gt;
-    &lt;li&gt;&lt;b&gt;Timón de Hierro&lt;/b&gt; – El que nunca pierde el rumbo.&lt;/li&gt;
+    &lt;li&gt;&lt;b&gt;<span class="hl">Capitán Barbanegra</span>&lt;/b&gt; – Estratega implacable.&lt;/li&gt;
+    &lt;li&gt;&lt;b&gt;<span class="hl">Corsario Rojo</span>&lt;/b&gt; – Maestro de la espada.&lt;/li&gt;
+    &lt;li&gt;&lt;b&gt;<span class="hl">Grumete Verde</span>&lt;/b&gt; – Aprendiz despistado.&lt;/li&gt;
+    &lt;li&gt;&lt;b&gt;<span class="hl">Timón de Hierro</span>&lt;/b&gt; – El que nunca pierde el rumbo.&lt;/li&gt;
 &lt;/ul&gt;
 </pre>
 
