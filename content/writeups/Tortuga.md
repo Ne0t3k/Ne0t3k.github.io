@@ -91,8 +91,8 @@ Se examina el sitio servido por Apache. La página principal enlaza a dos rutas 
 &lt;h1&gt;Bienvenido a Isla Tortuga&lt;/h1&gt;
 &lt;h2&gt;El refugio de los corsarios&lt;/h2&gt;
 &lt;p&gt;
-    &lt;a href="mapa.php"&gt;Ver el mapa de la isla&lt;/a&gt; | 
-    &lt;a href="tripulacion.php"&gt;Conocer la tripulación&lt;/a&gt;
+    <span class="hl">&lt;a href="mapa.php"&gt;Ver el mapa de la isla&lt;/a&gt;</span> | 
+    <span class="hl">&lt;a href="tripulacion.php"&gt;Conocer la tripulación&lt;/a&gt;</span>
 &lt;/p&gt;
 </pre>
 
@@ -100,13 +100,15 @@ Se examina el sitio servido por Apache. La página principal enlaza a dos rutas 
 
 Revisión manual de ambas páginas:
 
-![Página Web](/images/writeups/Tortuga/02-WebMapa.png)
-
 <pre class="term-log">
 <span class="cmd">$ curl -s http://10.0.2.17/mapa.php</span>
 ...
 &lt;p&gt;"Ey &lt;b&gt;<span class="hl">grumete</span>&lt;/b&gt; revisa la nota oculta que dejado en tu camarote..."&lt;/p&gt;
+</pre>
 
+![Página Web](/images/writeups/Tortuga/02-WebMapa.png)
+
+<pre class="term-log">
 <span class="cmd">$ curl -s http://10.0.2.17/tripulacion.php</span>
 &lt;ul&gt;
     &lt;li&gt;&lt;b&gt;Capitán Barbanegra&lt;/b&gt; – Estratega implacable.&lt;/li&gt;
